@@ -10,4 +10,5 @@ Features:
 - Log rotation
 - File configuration supported
 - WebDriver UI test support
+- UI Page Object Model implementation
 - SSH Client support 
